@@ -1,4 +1,4 @@
-# **nombre del proyecto**: _control de ingresos y salida
+# **nombre del proyecto**: control de ingresos y salida
 
 ## **resumen del proyecto**
 
