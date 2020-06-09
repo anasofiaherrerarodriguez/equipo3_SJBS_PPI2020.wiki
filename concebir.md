@@ -19,6 +19,9 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103668261_2502091130983
 <img
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103137583_2637388339831417_9099674107910370868_n.png?_nc_cat=103&_nc_sid=b96e70&_nc_ohc=RiIv9lgolgAAX-ue47A&_nc_ht=scontent.feoh5-1.fna&oh=ed804c6b202e14949694c4f7c7c8dc0d&oe=5F076629" img>
 
+<img
+src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_182505799830713_3258782799961714961_n.png?_nc_cat=110&_nc_sid=b96e70&_nc_ohc=FZ8IA5Z3nucAX_girsr&_nc_ht=scontent.feoh5-1.fna&oh=1c6962afe42c660b339c0a3de612df91&oe=5F05E344" img>
+
 
 ### visión del producto
 
