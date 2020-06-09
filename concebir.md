@@ -2,8 +2,7 @@
 <img
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQTGJQsXIdVnabZex_6WiGKMKKMHgYlfMd&usqp=CAU" img>
 
-# **_titulo del proyecto_** 
-# **control de ingresos y salidas**
+ # titulo del proyecto: control de ingresos y salidas
 
 
 ### diagrama de espina de pescado 
