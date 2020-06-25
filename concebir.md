@@ -2,7 +2,7 @@
 <img
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQTGJQsXIdVnabZex_6WiGKMKKMHgYlfMd&usqp=CAU" img>
 
- # titulo del proyecto: control de ingresos y salidas
+ # titulo del proyecto: control de ingresos y gastos 
 
 
 ##  _diagrama de espina de pescado_
