@@ -31,10 +31,3 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_1825057998307
 ###  validación con almenos 5 usuarios 
 
 
-###  pitch de identificación del problema a resolver (22/jun-26/jun):
-
-
-### informe: declaración del problema e identificación de la solución- tablero scrum
-
-
-###  módulos responsables: IR
