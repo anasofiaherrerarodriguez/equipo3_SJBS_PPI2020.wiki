@@ -1,4 +1,5 @@
 # declaración del problema e identificación de la solución:
+
 <img
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQTGJQsXIdVnabZex_6WiGKMKKMHgYlfMd&usqp=CAU" img>
 
