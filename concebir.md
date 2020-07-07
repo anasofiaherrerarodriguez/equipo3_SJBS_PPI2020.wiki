@@ -1,4 +1,5 @@
 # declaración del problema e identificación de la solución:
+El problema o necesidad que nosotros los desarrolladores de la app hemos encontrado es que los adultos usualmente no tienen buen uso de su dinero, o sea, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a los adultos a mitigar un poco esa derrochadera de plata, y que al mismo tiempo puedan tomar un medio de ahorro.
 
 <img
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQTGJQsXIdVnabZex_6WiGKMKKMHgYlfMd&usqp=CAU" img>
