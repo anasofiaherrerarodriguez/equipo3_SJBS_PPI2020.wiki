@@ -1,7 +1,3 @@
-# declaración del problema e identificación de la solución:
-
-### _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no tienen buen uso de su dinero, o sea, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a los adultos a mitigar un poco esa derrochad-era de plata, y que al mismo tiempo puedan tomar un medio de ahorro Y  asi mejorar su calidad de vida_
-
 <img
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQTGJQsXIdVnabZex_6WiGKMKKMHgYlfMd&usqp=CAU" img>
 
@@ -13,9 +9,18 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQT
 <img
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_180991480008624_3047289436096666518_n.png?_nc_cat=101&_nc_sid=ae9488&_nc_ohc=EZKgLwuGXuEAX9ElgR1&_nc_ht=scontent.feoh5-1.fna&oh=dbfdf8e580ae31e7113c02a4f8956d33&oe=5F354CDA" img>
 
-### **declaración de la situación del problema**
 
-### identificación de los interesados 
+# declaración del problema e identificación de la solución:
+
+### _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no saben administrar bien su dinero, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a mitigar  a los adultos en la derrochadera de plata, y que al mismo tiempo puedan tomar un método de ahorro Y asi mejorar su calidad de vida_
+
+
+# declaración de la situación del problema
+
+
+
+#  identificación de los interesados 
+
 <img
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103732585_627087574559305_5366426226381629939_n.png?_nc_cat=100&_nc_sid=ae9488&_nc_ohc=6VsJsObHAyMAX_2Qjkf&_nc_ht=scontent.feoh5-1.fna&oh=1b9c6e7bd4e2838af9014daba3dfd97a&oe=5F34656B" img>
 
@@ -29,9 +34,11 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103137583_2637388339831
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_182505799830713_3258782799961714961_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_ohc=HzqOA7-P-eYAX-Je33O&_nc_ht=scontent.feoh5-1.fna&oh=48ff59bb5b278c1e5a6aead2539be04e&oe=5F355944" img>
 
 
-### visión del producto
 
+# visión del producto
 
-###  validación con almenos 5 usuarios 
+incluir las metas 
+
+# validación con almenos 5 usuarios 
 
 
