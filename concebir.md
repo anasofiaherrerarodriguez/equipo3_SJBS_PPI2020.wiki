@@ -12,7 +12,7 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_1809914800086
 
 # declaración del problema e identificación de la solución:
 
-### _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no saben administrar bien su dinero, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a mitigar  a los adultos en la derrochadera de plata, y que al mismo tiempo puedan tomar un método de ahorro Y asi mejorar su calidad de vida_
+###  _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no saben administrar bien su dinero, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a mitigar  a los adultos en la derrochadera de plata, y que al mismo tiempo puedan tomar un método de ahorro Y asi mejorar su calidad de vida_
 
 
 # declaración de la situación del problema
