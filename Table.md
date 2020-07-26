@@ -19,14 +19,28 @@ preocupaciones sobre dicha problemática </td>
 <td> este proyecto como tal le serviría a todo el mundo</td>
 
 <tr>
-<td>fabian david herrera</td>
+<td> fabian david herrera </td>
 <td>guarda de seguridad </td>
-<td> </td>
+<td>fabian david herrera vanegas</td>
+<td> para un proyecto en un futuro con una mejor  estabilidad económica </td>
+<td>al banco por que por medio de mi ahorro ese dinero puede prestar a las demás personas y me lo devuelven con intereses</td>
+
+
 
 <tr>
 <td>nafer almanza</td>
 <td>guarda de seguridad </td>
-<td> </td>
+<td>nafer almanza</td>
+<td>para un futuro mas adelante y tener con que satisfacer sus necesidades</td>
+<td> es  importante para cualquier persona, pues sirve para sortear dificultades 
+económicas o materializar sueños sin necesidad de endeudarse.</td>
+
+<tr>
+<td></td>
+<td>Docente</td>
+<td></td>
+<td></td>
+<td></td>
 
 
 
