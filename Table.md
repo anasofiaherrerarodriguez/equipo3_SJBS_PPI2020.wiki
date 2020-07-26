@@ -46,8 +46,11 @@ económicas o materializar sueños sin necesidad de endeudarse.</td>
 <td>santiago</td>
 <td>estudiane</td>
 <td>santiago rojo</td>
-<td></td>
-<td></td>
+<td>Es importante porque muchas veces las personas no llevan registro de como se mueven 
+sus cuentas bancarias, entonces esto te ayuda a saber por ejemplo Deja un registro, en esa app puede reflejarse cuanto consigno </td>
+
+<td>Puede ser útil para todas las personas Y más en estos momentos que todos estamos en casa Y podemos 
+estar mas pendientes de nuestra cuentas y tarjetas</td>
 
 
 
