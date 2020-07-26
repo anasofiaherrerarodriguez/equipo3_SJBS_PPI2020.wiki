@@ -36,9 +36,16 @@ preocupaciones sobre dicha problemática </td>
 económicas o materializar sueños sin necesidad de endeudarse.</td>
 
 <tr>
-<td></td>
+<td>david gomez</td>
 <td>Docente</td>
+<td>david andres gomez jimenez</td>
 <td></td>
+<td></td>
+
+<tr>
+<td>santiago</td>
+<td>estudiane</td>
+<td>santiago rojo</td>
 <td></td>
 <td></td>
 
