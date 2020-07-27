@@ -43,5 +43,6 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_1825057998307
 
 
 # validación con almenos 5 usuarios 
+<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116266732_322086025505168_3270806337831607001_n.png?_nc_cat=104&_nc_sid=b96e70&_nc_ohc=SbJHzEUKt48AX-5vSq2&_nc_ht=scontent.feoh5-1.fna&oh=3c91ead44fff0787ed4640527b662619&oe=5F453535" img>
 
 
