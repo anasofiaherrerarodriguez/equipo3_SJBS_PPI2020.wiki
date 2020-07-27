@@ -36,11 +36,12 @@ preocupaciones sobre dicha problemática </td>
 económicas o materializar sueños sin necesidad de endeudarse.</td>
 
 <tr>
-<td>david gomez</td>
+<td>Jadir Alfonso</td>
 <td>Docente</td>
-<td>david andres gomez jimenez</td>
-<td></td>
-<td></td>
+<td>Jadir Alfonso alzate</td>
+<td>es importante en la medida que ayuda a las personas a tomar conciencia y llevar un control de los gatos, pesto que las personas estamos 
+acostumbrados a gastar y gastar y comprar cosas innecesarias,también es importante por que si la economía mejorara para las personas tambien estaria mejorando para el país el cual quedara muy golpeado por la pandemia </td>
+<td> el publico que le serviría son las personas que generan ingresos </td>
 
 <tr>
 <td>santiago</td>
