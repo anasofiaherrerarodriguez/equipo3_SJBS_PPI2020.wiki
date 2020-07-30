@@ -10,12 +10,15 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQT
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_180991480008624_3047289436096666518_n.png?_nc_cat=101&_nc_sid=ae9488&_nc_ohc=EZKgLwuGXuEAX9ElgR1&_nc_ht=scontent.feoh5-1.fna&oh=dbfdf8e580ae31e7113c02a4f8956d33&oe=5F354CDA" img>
 
 
-# declaración del problema e identificación de la solución:
+# declaración del problema:
+
+el habito de ahorro en las personas 
 
 ###  _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no saben administrar bien su dinero, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a mitigar  a los adultos en la derrochadera de plata, y que al mismo tiempo puedan tomar un método de ahorro Y asi mejorar su calidad de vida_
 
 
-# declaración de la situación del problema
+
+
 
 
 
