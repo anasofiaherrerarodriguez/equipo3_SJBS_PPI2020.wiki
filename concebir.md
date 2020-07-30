@@ -12,14 +12,7 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_1809914800086
 
 # declaración del problema:
 
-el habito de ahorro en las personas 
-
-###  _El problema o necesidad que nosotros los Desarrolladores de la app hemos encontrado es que los adultos usualmente no saben administrar bien su dinero, esto quiere decir que ellos derrochan plata en cosas innecesarias y por eso nosotros hemos decidido hacer esta app que ayude a mitigar  a los adultos en la derrochadera de plata, y que al mismo tiempo puedan tomar un método de ahorro Y asi mejorar su calidad de vida_
-
-
-
-
-
+### El hábito del ahorro es importante en la medida que ayuda a las personas a tomar conciencia y llevar un control de los gastos puesto que las personas estamos acostumbrados a gastar en cosas innecesarias. Un estudio realizado por el líder mundial de estudios de mercado Kantar dice que el 66% de los hogares gasta menos que su presupuesto definido o ingresos que obtiene; 22% gasta más de su propio presupuesto y 12% no establece un presupuesto fijo. Se habla mucho del hábito de ahorrar, pero no de cómo ser un buen ahorrador. Tener disciplina en economía mejora para las personas también estaría mejorando para el país el cual quedará golpeado por la pandemia este proyecto se encontrara por categorias  primaria donde se encontrara Arriendo, servicios, Mercado en la secundaria eventualidades ( cita médico, mandados, funerarias, entre otras), gastos familiares (ropa, compra de electrodoméstico) y en la  terciara Óseo y entretenimiento (fiestas, paseos, cine)
 
 
 #  identificación de los interesados 
