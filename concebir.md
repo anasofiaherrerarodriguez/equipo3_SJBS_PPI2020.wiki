@@ -10,9 +10,9 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQT
 src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_180991480008624_3047289436096666518_n.png?_nc_cat=101&_nc_sid=ae9488&_nc_ohc=EZKgLwuGXuEAX9ElgR1&_nc_ht=scontent.feoh5-1.fna&oh=dbfdf8e580ae31e7113c02a4f8956d33&oe=5F354CDA" img>
 
 
-# declaración del problema:
+# Declaración del problema:
 
-### El hábito del ahorro es importante en la medida que ayuda a las personas a tomar conciencia y llevar un control de los gastos puesto que las personas estamos acostumbrados a gastar en cosas innecesarias. Un estudio realizado por el líder mundial de estudios de mercado Kantar dice que el 66% de los hogares gasta menos que su presupuesto definido o ingresos que obtiene; 22% gasta más de su propio presupuesto y 12% no establece un presupuesto fijo. Se habla mucho del hábito de ahorrar, pero no de cómo ser un buen ahorrador. Tener disciplina en economía mejora para las personas también estaría mejorando para el país el cual quedará golpeado por la pandemia este proyecto se encontrara por categorias  primaria donde se encontrara Arriendo, servicios, Mercado en la secundaria eventualidades ( cita médico, mandados, funerarias, entre otras), gastos familiares (ropa, compra de electrodoméstico) y en la  terciara Óseo y entretenimiento (fiestas, paseos, cine)
+ ### El hábito del ahorro es importante en la medida que ayuda a las personas a tomar conciencia y llevar un control de los gastos puesto que las personas estamos acostumbrados a gastar en cosas innecesarias. Un estudio realizado por el líder mundial de estudios de mercado Kantar dice que el 66% de los hogares gasta menos que su presupuesto definido o ingresos que obtiene; 22% gasta más de su propio presupuesto y 12% no establece un presupuesto fijo. Se habla mucho del hábito de ahorrar, pero no de cómo ser un buen ahorrador. Tener disciplina en economía mejora para las personas también estaría mejorando para el país el cual quedará golpeado por la pandemia este proyecto se encontrara por categorias  primaria donde se encontrara Arriendo, servicios, Mercado en la secundaria eventualidades ( cita médico, mandados, funerarias, entre otras), gastos familiares (ropa, compra de electrodoméstico) y en la  terciara Óseo y entretenimiento (fiestas, paseos, cine)
 
 
 #  identificación de los interesados 
