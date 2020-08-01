@@ -1,4 +1,20 @@
 # Mapa de historias de usuario 
 
-<img src="https://mail.google.com/mail/u/0?ui=2&ik=f2b1bd1c9a&attid=0.1&permmsgid=msg-a:r-4147463287136110927&th=173ac11a90cb0d88&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ-KwaKioYkEVLGutlk5eFMOs-S58bEiy-tbK5vsOabSYwQG6TtFnObfb70yvG-tMSpcd8rhiuLEmHd9H9AbU3rZdsNMRB60iKSscEZcdJKk3z5I38R5dYQTqpo&disp=emb&realattid=ii_kdc7j6cs0"
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/116799230_3143459755738517_7415991262353335301_n.png?_nc_cat=104&_nc_sid=b96e70&_nc_ohc=rK-6L2Pe9LwAX8nU68H&_nc_ht=scontent-bog1-1.xx&oh=d1ad7ff2b882ce91537ccebc25360966&oe=5F4BBFBF" img>
+
+# Historia de usuario y criterios de aceptación 
+
+<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116278468_618711802355758_7254227748457288856_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_ohc=iGQ1rGz2H4EAX_Sz8hV&_nc_oc=AQl6hrSqteU8IKnY09oLDt6ezrEf-moVox3p5q-aLKM1hESbw6nNFqC45mv5Qg2ZdEM&_nc_ht=scontent.feoh5-1.fna&oh=304db3ab6f3bb401f50a47abd04c107c&oe=5F4AB6F5" img>
+
+<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/117003704_296507298241715_2558858800612144703_n.png?_nc_cat=100&_nc_sid=b96e70&_nc_ohc=oqh5Do6tlRkAX-OZGN_&_nc_ht=scontent.feoh5-1.fna&oh=cf312006ebf02b08eaced4b71d9e9fa1&oe=5F4A5B46" img>
+
+<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116843240_2820367414955840_6502407797505294583_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_ohc=dK080DjLe14AX8cVDYw&_nc_ht=scontent.feoh5-1.fna&oh=6bd86c36958e070cba480ab6c230b702&oe=5F4B8D65" img>
+
+<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116908875_616110835953771_3872885953341016606_n.png?_nc_cat=103&_nc_sid=b96e70&_nc_ohc=jP_yO1EH0D0AX_BZrfC&_nc_ht=scontent.feoh5-1.fna&oh=deb9bd2b28d3cfe92810c60d7c264a57&oe=5F4CD82B" img>
+
+
+
+
+
+
 
