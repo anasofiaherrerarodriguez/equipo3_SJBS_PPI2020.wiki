@@ -34,9 +34,8 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_1825057998307
 
 # visión del producto
 
-### -fomentar la cultura del ahorro individual para el retiro. Que al término de su vida laboral, los trabajadores 
-### cuenten con una considerable cantidad de dinero.
-### -incluir metas:para que el usuario tenga una meta propuesta acerca de sus viajes y compras 
+<img
+src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/117141807_606801070024086_8399826112364812308_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_ohc=w-J6qX4QDkoAX9w8fZU&_nc_ht=scontent.feoh5-1.fna&oh=115aa9f592db65dd24aba2bbf3ae4b95&oe=5F4C6D36" img>
 
 
 # validación con almenos 5 usuarios 
