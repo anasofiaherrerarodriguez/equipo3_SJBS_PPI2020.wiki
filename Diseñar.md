@@ -19,3 +19,8 @@
 https://marvelapp.com/prototype/24hgdc76
 
 
+# Flujo de tareas por funcionalidades
+![Diagrama en blanco (4)](https://user-images.githubusercontent.com/66695692/89691968-f5aff200-d8cf-11ea-931e-7a7c43f2015d.png)
+
+
+
