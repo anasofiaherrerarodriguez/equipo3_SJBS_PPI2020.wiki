@@ -27,4 +27,7 @@ https://marvelapp.com/prototype/24hgdc76
 <img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/117602693_784853372321667_7411539648844405300_n.png?_nc_cat=104&_nc_sid=b96e70&_nc_ohc=EY20FW-_vPkAX_9U_w5&_nc_ht=scontent-bog1-1.xx&oh=218a9b07d1dcbcf3c4944b6990f0f1ec&oe=5F54575F" img>
 
 
+# Prototipos de alta fidelidad enfocándose en la navegabilidad y usabilidad
+https://marvelapp.com/prototype/79j4456/screen/71858674
+
 
