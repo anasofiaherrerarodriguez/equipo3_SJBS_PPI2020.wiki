@@ -30,4 +30,5 @@ https://marvelapp.com/prototype/24hgdc76
 # Prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad
 https://marvelapp.com/prototype/79j4456/screen/71858674
 
-
+# cuadro de objetivos aplicando la metodología OOUX
+![OOUX](https://user-images.githubusercontent.com/66384125/89935915-935d3700-dbd8-11ea-8cfd-3fab2b1f380a.png)
