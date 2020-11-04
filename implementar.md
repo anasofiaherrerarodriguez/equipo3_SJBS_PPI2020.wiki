@@ -1,5 +1,10 @@
-pantallas de react
-backen 
+1 - Desarrollo Frontend del proyecto
+
+2 - Modelo Entidad - Relación
+3 - Definir los servicios del Backend
+4 - Diseño del modelo lógico de datos
+5 - Construcción de la BD haciendo uso de MySQL
+6 - Servicios principales - Backend
 
 <h1></h1>
 
