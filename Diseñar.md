@@ -1,17 +1,24 @@
 # Mapa de historias de usuario 
 
-<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/116799230_3143459755738517_7415991262353335301_n.png?_nc_cat=104&_nc_sid=b96e70&_nc_ohc=rK-6L2Pe9LwAX8nU68H&_nc_ht=scontent-bog1-1.xx&oh=d1ad7ff2b882ce91537ccebc25360966&oe=5F4BBFBF" img>
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/123737683_409215903582265_5381218972691488722_n.png?_nc_cat=107&ccb=2&_nc_sid=ae9488&_nc_ohc=TQ4cLy55QJwAX_-t9jj&_nc_ht=scontent-bog1-1.xx&oh=bb923d96a6257aabe840ce47cb7c70ae&oe=5FC7D0BA" img>
 
 # Historia de usuario y criterios de aceptación 
 
-<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116278468_618711802355758_7254227748457288856_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_ohc=iGQ1rGz2H4EAX_Sz8hV&_nc_oc=AQl6hrSqteU8IKnY09oLDt6ezrEf-moVox3p5q-aLKM1hESbw6nNFqC45mv5Qg2ZdEM&_nc_ht=scontent.feoh5-1.fna&oh=304db3ab6f3bb401f50a47abd04c107c&oe=5F4AB6F5" img>
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/123958581_1073770759741321_5002493572864063235_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_ohc=D1-F9mgW1sUAX-P-9Xk&_nc_ht=scontent-bog1-1.xx&oh=e52c44487fe0bda60d29a501eafc0606&oe=5FC86FFC" img>
 
-<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/117003704_296507298241715_2558858800612144703_n.png?_nc_cat=100&_nc_sid=b96e70&_nc_ohc=oqh5Do6tlRkAX-OZGN_&_nc_ht=scontent.feoh5-1.fna&oh=cf312006ebf02b08eaced4b71d9e9fa1&oe=5F4A5B46" img>
+<h1></h1>
 
-<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116843240_2820367414955840_6502407797505294583_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_ohc=dK080DjLe14AX8cVDYw&_nc_ht=scontent.feoh5-1.fna&oh=6bd86c36958e070cba480ab6c230b702&oe=5F4B8D65" img>
 
-<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116908875_616110835953771_3872885953341016606_n.png?_nc_cat=103&_nc_sid=b96e70&_nc_ohc=jP_yO1EH0D0AX_BZrfC&_nc_ht=scontent.feoh5-1.fna&oh=deb9bd2b28d3cfe92810c60d7c264a57&oe=5F4CD82B" img>
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/123807878_2801655953414319_3227367694400987312_n.png?_nc_cat=102&ccb=2&_nc_sid=ae9488&_nc_ohc=1kR2fkxc6rgAX_KGSFP&_nc_ht=scontent-bog1-1.xx&oh=cadb137b74562b22b4c26aa8c3923e95&oe=5FC777F4" img>
 
+<h1></h1>
+
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/123908339_681261246151816_892663417705649433_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=LjEuEnNaJHUAX99ejPs&_nc_ht=scontent-bog1-1.xx&oh=13db5f2e5c1619f48ca7856100f91cb5&oe=5FC74C83" img>
+
+<h1></h1>
+
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/123802076_343284883632306_4503578046911827393_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=wIz__qXvwaEAX_xBPJ7&_nc_ht=scontent-bog1-1.xx&oh=cd034097f5b75caef654dc57e045073c&oe=5FC7556B" img>
+<h1></h1>
 
 
 # prototipo baja y media fidelidad 
