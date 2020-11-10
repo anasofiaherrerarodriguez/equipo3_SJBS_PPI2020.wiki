@@ -18,7 +18,7 @@ src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/121702263_347795959630846
 <h1></h1>
 
 <img
-src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/121673472_695953864363149_6051974842787593305_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_ohc=8OF9nzxvUGQAX_ORPp2&_nc_ht=scontent-bog1-1.xx&oh=9f62aa8fe2d64208eb4d42f212af1ff9&oe=5FAFB83A" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/124815534_1087265158367159_3380531660091719433_n.png?_nc_cat=100&ccb=2&_nc_sid=ae9488&_nc_ohc=UW4jvmB4jnYAX-sgQdG&_nc_ht=scontent-bog1-1.xx&oh=8d45f2fc6232ef43769ced28e05f3c0c&oe=5FD15FF4" img>
 
 5 - Construcción de la BD haciendo uso de MySQL
 <h1></h1>
