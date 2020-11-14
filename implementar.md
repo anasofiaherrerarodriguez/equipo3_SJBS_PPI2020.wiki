@@ -4,7 +4,7 @@ https://equipo3-sjbs-ppi-2020.vercel.app/FormularioIngreso
 
 codesanblox
 
-https://codesandbox.io/s/unificacion-lgymk?file=/src/containers/Ppicontainer.js
+https://codesandbox.io/s/unificacion-lgymk?file=/src/components/Notificaciones.js
 
 2 - Modelo Entidad - Relación
 <h1></h1>
