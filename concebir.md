@@ -7,7 +7,7 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCk84XkigDaKq9aiEQT
 ##  _diagrama de espina de pescado_
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_180991480008624_3047289436096666518_n.png?_nc_cat=101&_nc_sid=ae9488&_nc_ohc=EZKgLwuGXuEAX9ElgR1&_nc_ht=scontent.feoh5-1.fna&oh=dbfdf8e580ae31e7113c02a4f8956d33&oe=5F354CDA" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/103269288_180991480008624_3047289436096666518_n.png?_nc_cat=101&ccb=2&_nc_sid=ae9488&_nc_ohc=rIR141CWnHoAX8D5BXw&_nc_ht=scontent-bog1-1.xx&oh=54b0b3d92e5ee7e1458d0df701c302ca&oe=5FDB69DA" img>
 
 
 # Declaración del problema y la situación:
@@ -19,26 +19,26 @@ src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103269288_1809914800086
 #  identificación de los interesados 
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103732585_627087574559305_5366426226381629939_n.png?_nc_cat=100&_nc_sid=ae9488&_nc_ohc=6VsJsObHAyMAX_2Qjkf&_nc_ht=scontent.feoh5-1.fna&oh=1b9c6e7bd4e2838af9014daba3dfd97a&oe=5F34656B" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/103006436_182505799830713_3258782799961714961_n.png?_nc_cat=110&ccb=2&_nc_sid=ae9488&_nc_ohc=KBZMgrcJ2EMAX8AYf5V&_nc_ht=scontent-bog1-1.xx&oh=42665548bd8702ba56fca62e20b72d81&oe=5FDB7644" img>
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103668261_250209113098310_8502101703770318108_n.png?_nc_cat=101&_nc_sid=ae9488&_nc_ohc=xotfOVE-epwAX-55f4s&_nc_ht=scontent.feoh5-1.fna&oh=9ba96e7a17d91df61dab72a07a18dd92&oe=5F37A5D5" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/103137583_2637388339831417_9099674107910370868_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=JIWz2qJwgfoAX_vpkxD&_nc_ht=scontent-bog1-1.xx&oh=f56bcebdf1971ee03f18f6fbf0ad0f3d&oe=5FDCF929" img>
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103137583_2637388339831417_9099674107910370868_n.png?_nc_cat=103&_nc_sid=ae9488&_nc_ohc=3Iz3Q4diQ1gAX_et8Kq&_nc_ht=scontent.feoh5-1.fna&oh=1cca7e1dc58e888a211b601ae9c719a8&oe=5F36DC29" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/103668261_250209113098310_8502101703770318108_n.png?_nc_cat=101&ccb=2&_nc_sid=ae9488&_nc_ohc=i7kCczVp594AX-sKVyL&_nc_ht=scontent-bog1-1.xx&oh=dc4944c7cf460f6bfb5bbc3f4af03901&oe=5FD9CE55" img>
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/103006436_182505799830713_3258782799961714961_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_ohc=HzqOA7-P-eYAX-Je33O&_nc_ht=scontent.feoh5-1.fna&oh=48ff59bb5b278c1e5a6aead2539be04e&oe=5F355944" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/103732585_627087574559305_5366426226381629939_n.png?_nc_cat=100&ccb=2&_nc_sid=ae9488&_nc_ohc=FBj9B_9eiXgAX_0biaY&_nc_ht=scontent-bog1-1.xx&oh=514a262df64f07b25bde3d7928efc673&oe=5FDA826B" img>
 
 
 
 # visión del producto
 
 <img
-src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/117141807_606801070024086_8399826112364812308_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_ohc=w-J6qX4QDkoAX9w8fZU&_nc_ht=scontent.feoh5-1.fna&oh=115aa9f592db65dd24aba2bbf3ae4b95&oe=5F4C6D36" img>
+src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/117141807_606801070024086_8399826112364812308_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_ohc=YqfIADDZpsIAX-oYiBv&_nc_ht=scontent-bog1-1.xx&oh=0f3c25e433a9a803f7effa34908030c0&oe=5FDACF36" img>
 
 
 # validación con almenos 5 usuarios 
-<img src="https://scontent.feoh5-1.fna.fbcdn.net/v/t1.15752-9/116266732_322086025505168_3270806337831607001_n.png?_nc_cat=104&_nc_sid=b96e70&_nc_ohc=SbJHzEUKt48AX-5vSq2&_nc_ht=scontent.feoh5-1.fna&oh=3c91ead44fff0787ed4640527b662619&oe=5F453535" img>
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.15752-9/116266732_322086025505168_3270806337831607001_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=v0DgJ40vbpgAX9-K1kq&_nc_ht=scontent-bog1-1.xx&oh=2f0a3a32ba55a41fa41b834fe71bb168&oe=5FDB8035" img>
 
 
